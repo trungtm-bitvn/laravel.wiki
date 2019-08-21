@@ -135,7 +135,7 @@ config.vm.synced_folder “/path/to/project/laravel", "/var/www/html/laravel"
 ```
 (Host) $ vagrant reload
 ```
-- Now everytime `vagrant up` and you change (Host)'s code, (Guest)'s code will be change also, and vice-versa.
+- Now everytime `vagrant up` and you change (Host)'s code, (Guest)'s code will be change also, and vice-versa.<br>
 **Please make sure all your source file is child of "/var/www/html/laravel" directory, To check**
 ```
 (Host) $ vagrant ssh
