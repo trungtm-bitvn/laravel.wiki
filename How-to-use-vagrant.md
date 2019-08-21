@@ -142,11 +142,11 @@ config.vm.synced_folder “/path/to/project/laravel", "/var/www/html/laravel"
 (Guest) $ ls -l /var/www/html/laravel
 ```
 **If there are sub-directories like below, it's ok**<br>
-`application` <br>
-`common`<br>
-`css`<br>
-`images`<br>
-`img`<br>
+`app` <br>
+`boostrap`<br>
+`config`<br>
+`database`<br>
+`public`<br>
 `...`<br>
 
 
