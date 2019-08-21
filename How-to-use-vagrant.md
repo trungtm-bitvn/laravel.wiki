@@ -104,7 +104,7 @@ Then Vagrantfile is generated automatically in the directory.
 config.vm.network "private_network", ip: "192.168.33.10"
 ```
 
-- sync folder configuration … enable to synchronize the source code in local with the code in vagrant
+- **sync folder configuration** enable to synchronize the source code in local with the code in vagrant
 
 First, you need to delete current code in vagrant.
 
@@ -135,7 +135,7 @@ config.vm.synced_folder “/path/to/project/laravel", "/var/www/html/laravel"
 ```
 (Host) $ vagrant reload
 ```
-
+- Now everytime `vagrant up` and you change (Host)'s code, (Guest)'s code will be change also, and vice-versa.
 **Please make sure all your source file is child of "/var/www/html/laravel" directory, To check**
 ```
 (Host) $ vagrant ssh
