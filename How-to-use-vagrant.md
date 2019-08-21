@@ -1,9 +1,9 @@
 ### The version of all software in vagrant
 
 * CentOS 7
-* Apache 2.4
-* MySQL 5.6.28
-* PHP 7.0
+* Apache 2.4.6
+* MySQL 5.7
+* PHP 7.0.33
  
 ## Install required software in advance
 
@@ -22,12 +22,13 @@ There are some **definitions** that we need to remember until the final steps of
 **Why virtual machine? Why vagrant?**
 - Virtual machine is the way to make sure you and your colleagues are developing on the same environment. Imagine some of us are using Windows, some Mac, some Linux, there should be different. A small difference now can be disaster in future. 
 - What we do with that virtual machine? We will install software that make our projects - websites - running. They are
-     + CentOS 6.6
-     + Apache 2.2.15
-     + MySQL 5.6.28
-     + PHP 5.3.3 
+     +  CentOS 7
+     +  Apache 2.4.6
+     +  MySQL 5.7
+     +  PHP 7.0.33
      + ...
-- Not only make webs running, we can play with virtual machine in high level, remoting to it, upgrade our system, uninstall PHP 5.3.3, and install PHP 7.0,... if we need, if project expect. In other words, your environment now and production server are same, if client want to change/add/delete something on production, we can try it first at our local.
+- Not only make webs running, we can play with virtual machine in high level, remoting to it, upgrade our system, uninstall PHP 5.3.3, and install PHP 7.0,... if we need, if project expect.
+- In other words, your environment now and production server are same, if client want to change/add/delete something on production, we can try it first at our local.
 - Dont be worry, Vagrant help us to create a virtual machine environment fast, moreover, we can communicate with that virtual machine easily. We can start it, remote it, terminate it using some lines of command.
 
 #### 0.2 Environments
@@ -39,8 +40,8 @@ There are some **definitions** that we need to remember until the final steps of
 > (Host) $ cd /path/to/vagrant
 > This means you need to run $ cd /path/to/vagrant on Host environment
 
-> (Guest) sudo rm -rf /var/www/html/okayama_rivets_hp
-> This means you need to run $ sudo rm -rf /var/www/html/okayama_rivets_hp Guest environment
+> (Guest) sudo rm -rf /var/www/html/laravel
+> This means you need to run $ sudo rm -rf /var/www/html/laravel Guest environment
 
 #### 0.3 Host environment Folder (Directory) structure
 - Now, we have 2 folders:  
