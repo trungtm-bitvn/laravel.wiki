@@ -48,9 +48,11 @@ There are some **definitions** that we need to remember until the final steps of
 **vagrant**: contain box file which have vagrant config to build and manage virtual machince (ex: D:\vagrant\ )  
 **project**: contain your source code (ex: D:\project \ )  
 - Please create these 2 folders in your Host environment, **remember to create them separately, no folder is child of the other**
+- Please put laravel.box to /path/to/vagrant also
 - In below steps, when you see
     + /path/to/vagrant - it means the path to **vagrant** folder you just created 
     + /path/to/project - it means the path to **project** folder you just created
+
 
 - That's all defs. Let's install our environment -->
 
