@@ -35,7 +35,7 @@ There are some **definitions** that we need to remember until the final steps of
 - Working with vagrant is about switching between environments, let's called
     + Host environment: is your **main** operating system (OS - Windows/OSX) and
     + Guest environment: the **virtual machine** OS (CentOS 6.6)
-- In below guide, there are many commands, to make sure the command work well, we need to stand on right environment. Wiki will always notice it for you.
+- In below guide, there are many commands, to make sure the command work well, we need to stand on right environment. This wiki will always notice it for you.
 > Ex. 
 > (Host) $ cd /path/to/vagrant
 > This means you need to run $ cd /path/to/vagrant on Host environment
