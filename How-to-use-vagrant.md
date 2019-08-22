@@ -33,15 +33,17 @@ There are some **definitions** that we need to remember until the final steps of
 
 #### 0.2 Environments
 - Working with vagrant is about switching between environments, let's called
-    + **Host **environment: is your **main** operating system (OS - Windows/OSX) and
-    + **Guest **environment: the **virtual machine** OS (CentOS 6.6)
+    + **Host** environment: is your **main** operating system (OS - Windows/OSX) and
+    + **Guest** environment: the **virtual machine** OS (CentOS 6.6)
 - In below guide, there are many commands, to make sure the command work well, we need to stand on right environment. This wiki will always notice it for you.
 - Ex. 
 > (Host) $ cd /path/to/vagrant <br>
---> This means you need to run $ cd /path/to/vagrant on Host environment
+
+  This means you need to run $ cd /path/to/vagrant on Host environment
 
 > (Guest) sudo rm -rf /var/www/html/laravel<br>
---> This means you need to run $ sudo rm -rf /var/www/html/laravel Guest environment
+
+  This means you need to run $ sudo rm -rf /var/www/html/laravel Guest environment
 
 #### 0.3 Host environment Folder (Directory) structure
 - Now, we have 2 folders:  
