@@ -12,7 +12,7 @@
  * Install soft Git-Bash https://git-scm.com/downloads
 
 
-## How to setup vagrant from okayama_rivets box
+## How to setup vagrant from laravel box
 ### 0. Before we start...
 There are some **definitions** that we need to remember until the final steps of this guide. If it's the first time you are here, please read it, thanks!
 #### 0.1 Vagrant
