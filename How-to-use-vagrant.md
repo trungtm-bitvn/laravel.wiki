@@ -209,27 +209,34 @@ Ex.
 ### 8. What if i have some new projects? What if i dont wanna use Laravel.test?
 Well, It's ok. 
 - If you have a new project that run on same environment
+
 ```
      +  CentOS 7
      +  Apache 2.4.6
      +  MySQL 5.7
      +  PHP 7.0.33
      + ...
-```
-- Clone your code from git first
-- Open your Vagrantfile
+``` 
+-
+     + Clone your code from git first
+     + Open your Vagrantfile
      + Add this line
+
 ```
 config.vm.synced_folder "/path/to/new/project", "/path/to/new/project/virtual_machine"
 ```
+-
      + Then do `vagrant reload`
      + Config vhost for new project
+
 ```
 (Host) $ vagrant ssh
 (Guest) $ sudo su 
 (Guest) # vi /etc/httpd/conf.d/vhost.conf
 ```
+-
      + Add these line at bottom
+
 ```
 <VirtualHost *:80>
   ServerName your.vhost.domain.name
@@ -241,9 +248,10 @@ config.vm.synced_folder "/path/to/new/project", "/path/to/new/project/virtual_ma
     Require all granted
   </Directory>
 </VirtualHost>
-
 ```
+-
     + EX.
+
 ```
 <VirtualHost *:80>
   ServerName local.laravel.tj
@@ -257,6 +265,7 @@ config.vm.synced_folder "/path/to/new/project", "/path/to/new/project/virtual_ma
 </VirtualHost>
 
 ```
+-
     + restart apache
 ```
 # systemctl restart httpd
@@ -268,6 +277,7 @@ config.vm.synced_folder "/path/to/new/project", "/path/to/new/project/virtual_ma
 (Guest) $ sudo su 
 (Guest) $ vi /etc/httpd/conf.d/vhost.conf
 ```
+-
     + Then change `laravel.test` to whatever you want and restart apache
 ```
 # systemctl restart httpd
