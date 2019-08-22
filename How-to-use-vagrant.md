@@ -161,6 +161,18 @@ Add this line to bottom of file
 Open Browser and type laravel.test. If laravel default web displayed, it's done.
 
 
+### 6. Regular uses of vagrant command
+- first, change dir to vagrant directory
+```
+Ex.
+(Host) $ cd /d/vagrant/laravel
+```
+- When you start coding, start it: `vagrant up`
+- When you stop coding, stop it: `vagrant halt`
+- When you wanna restart virtual machine: `vagrant reload`
+- When you wanna access virtual machine: `vagrant ssh`
+
+
 
 
 
