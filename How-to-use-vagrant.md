@@ -150,6 +150,16 @@ config.vm.synced_folder “/path/to/project/laravel", "/var/www/html/laravel"
 `database`<br>
 `public`<br>
 `...`<br>
+### 4. Configure Vhost
+For Windows, edit C:\Windows\System32\drivers\etc\hosts
+Add this line to bottom of file
+```
+192.168.33.10 laravel.test
+```
+
+### 5. Check result
+Open Browser and type laravel.test. If laravel default web displayed, it's done.
+
 
 
 
